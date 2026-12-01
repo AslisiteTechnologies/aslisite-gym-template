@@ -190,6 +190,8 @@ import prospectFitproFitnessClub from './fitpro-fitness-club.js';
 
 import prospectLifeGymPottammal from './life-gym-pottammal.js';
 
+import prospectNewFitnessFirstLadiesGym from './new-fitness-first-ladies-gym.js';
+
 const prospects = {
   'sample': sample,
 
@@ -382,6 +384,8 @@ const prospects = {
   'fitpro-fitness-club': prospectFitproFitnessClub,
 
   'life-gym-pottammal': prospectLifeGymPottammal,
+
+  'new-fitness-first-ladies-gym': prospectNewFitnessFirstLadiesGym,
 };
 
 export function getProspect(slug) {
