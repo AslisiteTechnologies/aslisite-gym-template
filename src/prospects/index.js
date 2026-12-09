@@ -196,6 +196,8 @@ import prospectBeFitBePro from './be-fit-be-pro.js';
 
 import prospectPgmFitnessPantheerankavu from './pgm-fitness-pantheerankavu.js';
 
+import prospectLigerFitnessVellimadukunnu from './liger-fitness-vellimadukunnu.js';
+
 const prospects = {
   'sample': sample,
 
@@ -394,6 +396,8 @@ const prospects = {
   'be-fit-be-pro': prospectBeFitBePro,
 
   'pgm-fitness-pantheerankavu': prospectPgmFitnessPantheerankavu,
+
+  'liger-fitness-vellimadukunnu': prospectLigerFitnessVellimadukunnu,
 };
 
 export function getProspect(slug) {
