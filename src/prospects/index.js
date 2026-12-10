@@ -198,6 +198,8 @@ import prospectPgmFitnessPantheerankavu from './pgm-fitness-pantheerankavu.js';
 
 import prospectLigerFitnessVellimadukunnu from './liger-fitness-vellimadukunnu.js';
 
+import prospectAlphaFitnessZone from './alpha-fitness-zone.js';
+
 const prospects = {
   'sample': sample,
 
@@ -398,6 +400,8 @@ const prospects = {
   'pgm-fitness-pantheerankavu': prospectPgmFitnessPantheerankavu,
 
   'liger-fitness-vellimadukunnu': prospectLigerFitnessVellimadukunnu,
+
+  'alpha-fitness-zone': prospectAlphaFitnessZone,
 };
 
 export function getProspect(slug) {
