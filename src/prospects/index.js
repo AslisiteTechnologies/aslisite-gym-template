@@ -200,6 +200,8 @@ import prospectLigerFitnessVellimadukunnu from './liger-fitness-vellimadukunnu.j
 
 import prospectAlphaFitnessZone from './alpha-fitness-zone.js';
 
+import prospectShapeSFamilyFitnessClub from './shape-s-family-fitness-club.js';
+
 const prospects = {
   'sample': sample,
 
@@ -402,6 +404,8 @@ const prospects = {
   'liger-fitness-vellimadukunnu': prospectLigerFitnessVellimadukunnu,
 
   'alpha-fitness-zone': prospectAlphaFitnessZone,
+
+  'shape-s-family-fitness-club': prospectShapeSFamilyFitnessClub,
 };
 
 export function getProspect(slug) {
